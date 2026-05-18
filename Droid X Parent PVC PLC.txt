@@ -1,0 +1,160 @@
+# Privacy Policy for DroidX Parent
+
+**Effective Date:** May 18, 2026
+
+Welcome to the **DroidX Parent** application. This Privacy Policy explains how DroidX Parent collects, uses, stores, and protects user information when using our parental control and child monitoring services.
+
+By using DroidX Parent, you agree to the practices described in this Privacy Policy.
+
+---
+
+## 1. Information We Collect
+
+DroidX Parent may collect the following types of information:
+
+### a) Account Information
+
+* Parent and child account details
+* Email address
+* Device identifiers
+
+### b) Device & Usage Information
+
+* Installed applications
+* App usage statistics
+* Screen time data
+* Device status and permissions
+
+### c) Location Information
+
+* Real-time device location
+* Background location updates for child safety and tracking
+
+### d) Accessibility & Monitoring Data
+
+With proper user consent, DroidX Parent may use Android Accessibility Services to:
+
+* Monitor app activity
+* Enforce app blocking and screen time restrictions
+* Detect foreground applications
+
+### e) Media & Storage Access
+
+The app may access device storage only for:
+
+* Profile images
+* App-related uploads
+* Cached data required for functionality
+
+---
+
+## 2. How We Use Information
+
+We use collected information to:
+
+* Provide parental monitoring features
+* Track child device location
+* Manage screen time and app restrictions
+* Improve app performance and security
+* Synchronize data between parent and child devices
+* Prevent unauthorized access and misuse
+
+---
+
+## 3. Firebase Services
+
+DroidX Parent uses Google Firebase services including:
+
+* Firebase Authentication
+* Firebase Realtime Database
+* Firebase Cloud Messaging
+* Firebase Storage
+
+These services may process limited data according to [Firebase Privacy Policy](https://firebase.google.com/support/privacy?utm_source=chatgpt.com).
+
+---
+
+## 4. Permissions Used
+
+DroidX Parent may request the following permissions:
+
+* Accessibility Service
+* Usage Access Permission
+* Location Permission
+* Notification Access
+* Background Service Permission
+* Storage Permission
+* Device Admin permissions (if enabled)
+
+These permissions are required strictly for parental control functionality.
+
+---
+
+## 5. Data Sharing
+
+We do **not** sell user data to third parties.
+
+Information may only be shared:
+
+* Between linked parent and child devices
+* With trusted cloud service providers required for app functionality
+* When required by law or legal process
+
+---
+
+## 6. Data Security
+
+We implement reasonable security measures to protect user data, including:
+
+* Secure Firebase authentication
+* Restricted database access rules
+* Encrypted communication where applicable
+
+However, no internet-based service is completely secure.
+
+---
+
+## 7. Children's Privacy
+
+DroidX Parent is designed for parental supervision purposes and should only be used with the consent and knowledge of the parent or legal guardian.
+
+Parents are responsible for:
+
+* Informing children about monitoring activities
+* Ensuring lawful use according to local regulations
+
+---
+
+## 8. Data Retention
+
+We retain user data only as long as necessary to provide app functionality and comply with legal obligations.
+
+Users may request account deletion and associated data removal.
+
+---
+
+## 9. Third-Party Services
+
+DroidX Parent may integrate with third-party services such as:
+
+* Google Google Maps APIs
+* Firebase Firebase Services
+
+Their privacy practices are governed by their respective policies.
+
+---
+
+## 10. Changes to This Privacy Policy
+
+We may update this Privacy Policy periodically. Changes will be reflected by updating the effective date above.
+
+Continued use of the application after updates constitutes acceptance of the revised policy.
+
+---
+
+## 11. Contact Us
+
+For questions or concerns regarding this Privacy Policy, contact:
+
+**Developer:** Rajat Dashore
+**Email:** [rajatdashore@gmail.com](mailto:rajatdashore@gmail.com)
